@@ -1,0 +1,1 @@
+Our team started with a common problem faced by many university students, the trouble of finding and participating in ad-hoc social activities when we are idle. Despite the fact that people want to hang out with new people on the spot, we discovered there is no such mechanism allowing everyone willing to hang out in a quick and efficient way.
