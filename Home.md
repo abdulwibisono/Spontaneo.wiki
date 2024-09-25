@@ -27,3 +27,7 @@ We think there are good things to be found wherever you are. Spontaneo A vision 
 
 No matter if you live in bustling metropolitan cities, out in the countryside, or on the go: Spontaneo means more activities, new contacts and quality time for every single person.
 
+
+**_See More_**
+[Design Process Overview](./Design-Process)
+
