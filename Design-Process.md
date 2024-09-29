@@ -6,7 +6,7 @@ Our team started with a common problem faced by many university students, the tr
 
 
 _**Steps of Design Process:**_
-1. Research Findings and User Insights
+[1. Research Findings and User Insights](https://github.com/abdulwibisono/Spontaneo/wiki/First-Step:-Research-Findings-and-User-Insights)
 2. Design Brainstorm and Prototyping
 3. Coding
 
