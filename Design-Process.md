@@ -16,7 +16,7 @@ Our team started with a common problem faced by many university students, the tr
 _**Steps of Design Process:**_
 
 
-## Research Findings and User Insights (by 8/9/2024)
+## Research Findings and User Insights (per 8/9/2024)
 ### Interviews
 The first thing our group did, was to better understand user needs and validate our assumptions, we conducted a series of user interviews and distributed a questionnaire to our target audience.
 
@@ -63,7 +63,7 @@ To get a better understanding of the users' needs of features and to balance the
 In the first standup, the feedback we got based on this interview was good. Prior to the standup, we already got an outline of how the app would be. However, the features need to be specific to the problem space and users' needs and how they correlate with the area of social and mobile computing. We finally have come up with a solid solution for the features thanks to our conducted questionnaire, interviews, and feedback from the teaching team after the standup.
 
 
-## Design Brainstorm and Prototyping
+## Design Brainstorm and Prototyping (per 23/9/2024)
 Equipped with research insights we started to translate these findings into design concepts. Building a concept to test if the app added up according to the use case and user needs/ preferences, we made prototypes in Figma. We are trying to make the Figma and the actual prototype almost parallelly so that all of us can monitor the progress.
 
 ### Real-time home screen feed with nearby activities (based on location and interest)
@@ -79,5 +79,5 @@ Equipped with research insights we started to translate these findings into desi
 * **Prototyping:** 50%
 
 ### Profile and Settings
-* **Figma Design:** 70% (minus edit profile and each settings features)
-* **Prototyping:** 70%
+* **Figma Design:** 60% (minus edit profile and each settings features)
+* **Prototyping:** 60%
