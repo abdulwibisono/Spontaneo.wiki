@@ -58,10 +58,6 @@ To get a better understanding of the users' needs of features and to balance the
 
 * Rewards System: The idea of a rewards (e.g. cafe discounts) system was by far the thing that was most likely to make people use Spontaneo, so gamification and incentives would be absolutely key features to establish.
 
-### After Standup
-
-In the first standup, the feedback we got based on this interview was good. Prior to the standup, we already got an outline of how the app would be. However, the features need to be specific to the problem space and users' needs and how they correlate with the area of social and mobile computing. We finally have come up with a solid solution for the features thanks to our conducted questionnaire, interviews, and feedback from the teaching team after the standup.
-
 
 ## Design Brainstorm and Prototyping (per 23/9/2024)
 Equipped with research insights we started to translate these findings into design concepts. Building a concept to test if the app added up according to the use case and user needs/ preferences, we made prototypes in Figma. We are trying to make the Figma and the actual prototype almost parallelly so that all of us can monitor the progress.
@@ -81,3 +77,7 @@ Equipped with research insights we started to translate these findings into desi
 ### Profile and Settings
 * **Figma Design:** 60% (minus edit profile and each settings features)
 * **Prototyping:** 60%
+
+## After First Standup (9/9/2024)
+
+Prior to the first standup, we already concluded the research phase of our project. And started the Figma design and app prototyping. In the first standup, the feedback we got based on the progress was great. Prior to the standup, we already got an outline of how the app would be. However, the features need to be specific to the problem space and users' needs and how they correlate with the area of social and mobile computing. We finally have come up with a solid solution for the features thanks to our conducted questionnaire, interviews, and feedback from the teaching team.
