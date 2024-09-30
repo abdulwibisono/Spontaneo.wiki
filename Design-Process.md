@@ -64,11 +64,11 @@ Equipped with research insights we started to translate these findings into desi
 
 ### Real-time home screen feed with nearby activities (based on location and interest)
 * **Figma design:** done
-* **Prototyping:** 80% done
+* **Prototyping:** 70% done
 
 ### Explore and Create Activity Screen: Search activity and flow for making and hosting their own activities easily for the user.
-* **Figma Design:** 90% (minus interactivity and buttons)
-* **Prototyping:** 80% (minus backend)
+* **Figma Design:** 70% (minus interactivity and buttons)
+* **Prototyping:** 70% (minus backend)
 
 ### Rewards
 * **Figma Design:** 50%
