@@ -9,8 +9,8 @@ Our team started with a common problem faced by many university students, the tr
 **Our Solution:**  To address this issue, we created a mobile application that is going to help people to participate in spontaneous activities based on the combination of user location and interests. We wanted to develop a platform for people to discover and organize things-to-do, in the moment, hence filling the void between social planning and opportunistic meet-ups.
 
 **Joblist:**
-* Main Researchers (including Interviews, Questionnaire, Evaluation, etc) and Figma Prototyping: **Nicholas and Syafiqo**
-* Main Developer: **Abdul, Bilhuda, Syafiqo**
+* Researchers (including Interviews, Questionnaire, Evaluation, etc) and Figma Prototyping: **Nicholas and Syafiqo**
+* Developer: **Abdul, Bilhuda, Syafiqo**
 * Design and Content: **Nicholas**
 * After the main jobs are done, each team member who doesn't have anything to do may help teammates in need.
 
