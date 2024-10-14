@@ -1,4 +1,6 @@
-**[Promotional Poster: Coming Soon]**
+
+![SpontaneoPoster_A3](https://github.com/user-attachments/assets/e25d991b-e44a-4350-bce5-f181b6735045)
+
 
 Our team started with a common problem faced by many university students, the trouble of finding and participating in ad-hoc social activities when we are idle. Despite the fact that people want to hang out with new people on the spot, we discovered there is no such mechanism allowing everyone willing to hang out in a quick and efficient way.
 
@@ -48,6 +50,8 @@ Safety Concerns: He appreciates the enhanced safety of knowing for a fact where 
 --------------------------------------------------------------------------------------------------------------------------------------------
 ### Questionnaire
 
+[Questionnaire questions can be found here.](https://github.com/abdulwibisono/Spontaneo/wiki/Questionnaire)
+
 To get a better understanding of the users' needs of features and to balance them with our concept within social and mobile computing areas, For the second step, we did a questionnaire that was spread to our university colleagues and their friends. The insights we got can be seen below.
 
 * Spontaneous activities: Almost all respondents have participated in at least some spontaneous social activities occasionally, with some participating daily.
@@ -61,25 +65,48 @@ To get a better understanding of the users' needs of features and to balance the
 * Rewards System: The idea of a rewards (e.g. cafe discounts) system was by far the thing that was most likely to make people use Spontaneo, so gamification and incentives would be absolutely key features to establish.
 
 
-## Design Brainstorm and Prototyping (per 23/9/2024)
-Equipped with research insights we started to translate these findings into design concepts. Building a concept to test if the app added up according to the use case and user needs/ preferences, we made prototypes in Figma. We are trying to make the Figma and the actual prototype almost parallelly so that all of us can monitor the progress.
+## Design Brainstorm and Prototyping (per 13/10/2024)
 
-### Real-time home screen feed with nearby activities (based on location and interest)
-* **Figma design:** done
-* **Prototyping:** 70% done
+Equipped with research insights we started to translate these findings into design concepts. Building a concept to test if the app added up according to the use case and user needs/ preferences, we made prototypes in Figma. We are trying to make the Figma and the actual prototype almost parallelly so that all of us can monitor the progress. Since this course doesn't require us to make a fully built product, we did what we think a fully working prototype.
 
-### Explore and Create Activity Screen: Search activity and flow for making and hosting their own activities easily for the user.
-* **Figma Design:** 70% (minus interactivity and buttons)
-* **Prototyping:** 70% (minus backend)
+### Per 23/9/2024
+* **Real-time home screen feed with nearby activities (based on location and interest)**
 
-### Rewards
-* **Figma Design:** 50%
-* **Prototyping:** 50%
+  Figma design: done
 
-### Profile and Settings
-* **Figma Design:** 60% (minus edit profile and each settings features)
-* **Prototyping:** 60%
+  Prototyping: 70% done
+
+* **Explore and Create Activity Screen: Search activity and flow for making and hosting their own activities easily for the user**
+
+  Figma Design: 70% (minus interactivity and buttons)
+
+  Prototyping: 70% (minus backend)
+
+* **Rewards**
+
+  Figma Design: 50%
+
+  Prototyping: 50%
+
+* **Profile and Settings**
+
+  Figma Design: 60% (minus edit profile and each settings features)
+
+  Prototyping: 60%
+
+### Per 13/10/2024
+
+* Real-time home screen feed with nearby activities (based on location and interest): 100%
+* Explore and Create Activity Screen: Search activity and flow for making and hosting their own activities easily for the user: 100%
+* Rewards: 100%
+* Profile and Settings: 100%
 
 ## After First Standup (9/9/2024)
 
 Prior to the first standup, we already concluded the research phase of our project. And started the Figma design and app prototyping. In the first standup, the feedback we got based on the progress was great. Prior to the standup, we already got an outline of how the app would be. However, the features need to be specific to the problem space and users' needs and how they correlate with the area of social and mobile computing. We finally have come up with a solid solution for the features thanks to our conducted questionnaire, interviews, and feedback from the teaching team.
+
+## After Second Standup (30/9/2024)
+
+We did some refining and more features for this standup. The outcome from the teaching team was very positive and we are very on track. Although some refinements required. This standup was again quite a success. The only critique we got was "Is it social or mobile enough?". After this standup, we continued working on the app, making sure that this app can lead to "as social and mobile as possible".
+
+## After Tradeshow (TBC)
