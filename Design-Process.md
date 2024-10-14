@@ -17,7 +17,9 @@ _**Steps of Design Process:**_
 
 
 ## Research Findings and User Insights (per 8/9/2024)
-### Interviews
+### Interview
+[Interview questions can be found here.](https://github.com/abdulwibisono/Spontaneo/wiki/Interview)
+
 The first thing our group did, was to better understand user needs and validate our assumptions, we conducted a series of user interviews and distributed a questionnaire to our target audience.
 
 **1. Matthew**
