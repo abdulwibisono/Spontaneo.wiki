@@ -21,7 +21,7 @@ Our team started with a common problem faced by many university students, the tr
 ### Interview
 [Interview questions can be found here.](https://github.com/abdulwibisono/Spontaneo/wiki/Interview)
 
-The first thing our group did, was to better understand user needs and validate our assumptions, we conducted a series of user interviews and distributed a questionnaire to our target audience.
+The first thing our group did, was to better understand user needs and validate our assumptions, we conducted a series of user interviews to our target audience.
 
 **1. Matthew**
 
@@ -51,7 +51,7 @@ Safety Concerns: He appreciates the enhanced safety of knowing for a fact where 
 
 [Questionnaire questions can be found here.](https://github.com/abdulwibisono/Spontaneo/wiki/Questionnaire)
 
-To get a better understanding of the users' needs of features and to balance them with our concept within social and mobile computing areas, For the second step, we did a questionnaire that was spread to our university colleagues and their friends. The insights we got can be seen below.
+To get a better understanding of the users' needs of features and to balance them with our concept within social and mobile computing areas, For the second step, we did a questionnaire that was spread to our university colleagues and their friends.
 
 * Spontaneous activities: Almost all respondents have participated in at least some spontaneous social activities occasionally, with some participating daily.
 
@@ -59,7 +59,7 @@ To get a better understanding of the users' needs of features and to balance the
 
 * Filtering: Especially by interest, an overwhelmingly large proportion of people indicated that their desire to filter activities based on interests was extremely important, suggesting a value in personalising the experience.
 
-* The main concerns: The most common negative responses were regarding the types of activities and privacy, with calls for clear activity descriptions in-app and safety settings.
+* Main concerns: The most common negative responses were regarding the types of activities and privacy, with calls for clear activity descriptions in-app and safety settings.
 
 * Rewards System: The idea of a rewards (e.g. cafe discounts) system was by far the thing that was most likely to make people use Spontaneo, so gamification and incentives would be absolutely key features to establish.
 
@@ -69,13 +69,13 @@ To get a better understanding of the users' needs of features and to balance the
 Equipped with research insights we started to translate these findings into design concepts. Building a concept to test if the app added up according to the use case and user needs/ preferences, we made prototypes in Figma. We are trying to make the Figma and the actual prototype almost parallelly so that all of us can monitor the progress. Since this course doesn't require us to make a fully built product, we did what we think a fully working prototype.
 
 ### Per 23/9/2024
-* **Real-time home screen feed with nearby activities (based on location and interest)**
+* **Real-time home screen feed with nearby activities**
 
   Figma design: done
 
   Prototyping: 70% done
 
-* **Explore and Create Activity Screen: Search activity and flow for making and hosting their own activities easily for the user**
+* **Explore and Create Activity Screen**
 
   Figma Design: 70% (minus interactivity and buttons)
 
