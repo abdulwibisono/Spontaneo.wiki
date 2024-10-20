@@ -28,3 +28,14 @@ We also did a questionnaire that was spread to some students at UQ. Here are the
 
 ![Question7](https://github.com/user-attachments/assets/d8bd0f6b-74dd-45bc-b0b1-b8c22351abed)
 
+
+## Outcomes and Insights
+* Spontaneous activities: Almost all respondents have participated in at least some spontaneous social activities occasionally, with some participating daily.
+
+* Favourite activities: Respondents expressed a strong interest in things such as study sprints, coffee dates and sports or social activities.
+
+* Filtering: Especially by interest, an overwhelmingly large proportion of people indicated that their desire to filter activities based on interests was extremely important, suggesting a value in personalising the experience.
+
+* Main concerns: The most common negative responses were regarding the types of activities and privacy, with calls for clear activity descriptions in-app and safety settings.
+
+* Rewards System: The idea of a rewards (e.g. cafe discounts) system was by far the thing that was most likely to make people use Spontaneo, so gamification and incentives would be absolutely key features to establish.
