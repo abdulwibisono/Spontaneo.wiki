@@ -87,3 +87,10 @@ We finalised all of the features before the tradeshow. We also prepared some pos
 
 ## Conclusion
 Thus, Spontaneo opens the doors for university students to get in touch with each other in real time spontaneously and safely. We designed a solution that closes the gap between what people plan to do and what they actually do, cemented by iterations, user testing, and feedback from industry experts. We are also considering taking this project further, by trying to make it available on App Store.
+
+## References
+McCallum, C., Rooksby, J., & Gray, C. M. (2018). Evaluating the Impact of Physical Activity Apps and Wearables: Interdisciplinary Review. JMIR MHealth and UHealth, 6(3), e58. https://doi.org/10.2196/mhealth.9054
+
+‌Timmermans, E., & De Caluwé, E. (2017). To Tinder or not to Tinder, that’s the question: An individual differences perspective to Tinder use and motives. Personality and Individual Differences, 110(1), 74–79. https://doi.org/10.1016/j.paid.2017.01.026
+
+‌
