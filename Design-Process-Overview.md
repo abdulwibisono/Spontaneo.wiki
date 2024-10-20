@@ -7,7 +7,7 @@ Our team started with a common problem faced by many university students, the tr
 
 **Problem statement:** How might we build a platform that allows its users to discover and participate in impromptu occasions happening around them currently creating an instant social escape route as well as helping in new connections?
 
-**Our Solution:**  To address this issue, we created a mobile application that is going to help people to participate in spontaneous activities based on the combination of user location and interests. We wanted to develop a platform for people to discover and organize things-to-do, in the moment, hence filling the void between social planning and opportunistic meet-ups.
+**Our Solution:**  To address this issue, we created a mobile application that is going to help people to participate in spontaneous activities based on the combination of user location and interests. We wanted to develop a platform for people to discover and organize things-to-do, in the moment, hence filling the void between social planning and opportunistic meet-ups. Since this course doesn't specify what platform we should use, we are using Swift for iOS to develop our prototype.
 
 ## Joblist
 * Researchers (Interviews, Questionnaire, Analysis, Evaluation, etc) and Figma Prototyping: **Nicholas and Syafiqo**
@@ -30,15 +30,7 @@ Questionnaire questions can be found [here.](https://github.com/abdulwibisono/Sp
 
 To get a better understanding of the users' needs of features and to balance them with our concept within social and mobile computing areas, For the second step, we did a questionnaire that was spread to our university colleagues and their friends.
 
-* Spontaneous activities: Almost all respondents have participated in at least some spontaneous social activities occasionally, with some participating daily.
-
-* Favourite activities: Respondents expressed a strong interest in things such as study sprints, coffee dates and sports or social activities.
-
-* Filtering: Especially by interest, an overwhelmingly large proportion of people indicated that their desire to filter activities based on interests was extremely important, suggesting a value in personalising the experience.
-
-* Main concerns: The most common negative responses were regarding the types of activities and privacy, with calls for clear activity descriptions in-app and safety settings.
-
-* Rewards System: The idea of a rewards (e.g. cafe discounts) system was by far the thing that was most likely to make people use Spontaneo, so gamification and incentives would be absolutely key features to establish.
+Our questionnaire tells us that most of the respondents are sometimes involved in spontaneous social activities, and there are respondents who do it every day. Study sprints, coffee dates, sports are popular. They expressed a strong preference with a large majority for filtering activities by interest, and stressing the need for a personalised experience. Privacy and clear activity descriptions were the main concerns and therefore safety settings were added. This idea of a rewards system (e.g. cafe discounts) was also popular amongst options to gamify in order to maximise user engagement.
 
 
 ## Ethical Consideration
@@ -91,3 +83,7 @@ We did some refining and more features for this standup. The outcome from the te
 
 ## After Tradeshow 
 We finalised all of the features before the tradeshow. We also prepared some post-its to ask the guests to give their spontaneous reaction, feedback, or comments about our prototype. The feedback from the tradeshow we got were almost all positive. The ONLY critique we got was, the idea of the prototype was great, but how if a user potentially doing some misconduct or disgraceful action during the meetups. We accepted that critique, but again, we consider it "beyond our scope".
+
+
+## Conclusion
+Thus, Spontaneo opens the doors for university students to get in touch with each other in real time spontaneously and safely. We designed a solution that closes the gap between what people plan to do and what they actually do, cemented by iterations, user testing, and feedback from industry experts. We are also considering taking this project further, by trying to make it available on App Store.
