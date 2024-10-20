@@ -1,5 +1,6 @@
+![SpontaneoLogo](https://github.com/user-attachments/assets/039faeee-6a09-43b9-9179-008d3bdbc848)
 
-![SpontaneoPoster_A3](https://github.com/user-attachments/assets/e25d991b-e44a-4350-bce5-f181b6735045)
+Promotional Material can be found [here](https://github.com/abdulwibisono/Spontaneo/wiki/Promotional-Material).
 
 
 Our team started with a common problem faced by many university students, the trouble of finding and participating in ad-hoc social activities when we are idle. Despite the fact that people want to hang out with new people on the spot, we discovered there is no such mechanism allowing everyone willing to hang out in a quick and efficient way.
@@ -9,47 +10,23 @@ Our team started with a common problem faced by many university students, the tr
 **Our Solution:**  To address this issue, we created a mobile application that is going to help people to participate in spontaneous activities based on the combination of user location and interests. We wanted to develop a platform for people to discover and organize things-to-do, in the moment, hence filling the void between social planning and opportunistic meet-ups.
 
 **Joblist:**
-* Researchers (including Interviews, Questionnaire, Evaluation, etc) and Figma Prototyping: **Nicholas and Syafiqo**
+* Researchers (Interviews, Questionnaire, Analysis, Evaluation, etc) and Figma Prototyping: **Nicholas and Syafiqo**
 * Developer: **Abdul, Bilhuda, Syafiqo**
 * Design and Content: **Nicholas**
-* After the main jobs are done, each team member who doesn't have anything to do may help teammates in need.
 
 
 
 
 ## Research Findings and User Insights (per 8/9/2024)
 ### Interview
-[Interview questions can be found here.](https://github.com/abdulwibisono/Spontaneo/wiki/Interview)
+Interview questions can be found [here.](https://github.com/abdulwibisono/Spontaneo/wiki/Interview)
 
-The first thing our group did, was to better understand user needs and validate our assumptions, we conducted a series of user interviews to our target audience.
-
-**1. Matthew**
-
-**Issues:** He does poorly with on-the-fly socializing and is often left out because he doesn't receive in time information regarding events happening that same day.
-
-**App Features:** He likes the idea of “hotspots” displaying areas of high activity, and says it would encourage him to come to sporadic meetups
-Safety Concerns: He appreciates the enhanced safety of knowing for a fact where groups already congregate.
-
-
-**2. Azra**
-
-**Issues:** Azra feels disconnected from non-digital social activity, and finds it hard to know in real-time where people are congregating.
-
-**App Features:** She likes the enticing notion of coordinating impromptu cultural exchange events, especially when she can see where other students are gathering.
-
-**Safety Concerns** As with Matthew, she sees hotspots as a way to interact in those group settings which are safe.
-
-
-**3. Nafis**
-
-**Issues:** Nafis is an outgoing person but he often arrives late to real-time events because there’s no way of knowing where people are assembling.
-
-**App Features:** He liked that the app lets you check out live hotspots and join groups right on the spot. He is also looking forward to them end up as live openmotion meetups that others can come and join in right then.
+We first embarked on interviews and questionnaires to gather understanding about the users’ needs. In our interviews, we found particularly acute pain points such as limited access to real time social activities and concerns for safety in group gatherings. These issues led to proposal of the hotspots feature and user feedback led to addition of a rewards system (e.g., cafe discounts) to encourage engagement.
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 ### Questionnaire
 
-[Questionnaire questions can be found here.](https://github.com/abdulwibisono/Spontaneo/wiki/Questionnaire)
+Questionnaire questions can be found [here.](https://github.com/abdulwibisono/Spontaneo/wiki/Questionnaire)
 
 To get a better understanding of the users' needs of features and to balance them with our concept within social and mobile computing areas, For the second step, we did a questionnaire that was spread to our university colleagues and their friends.
 
@@ -64,9 +41,13 @@ To get a better understanding of the users' needs of features and to balance the
 * Rewards System: The idea of a rewards (e.g. cafe discounts) system was by far the thing that was most likely to make people use Spontaneo, so gamification and incentives would be absolutely key features to establish.
 
 
+## Ethical Consideration
+We are taking privacy and safety concerns seriously in our project. Using the “Ethics for Designers” framework, the problem of ethical considerations including data privacy and user safety are evaluated with care. This has been detailed [here](https://github.com/abdulwibisono/Spontaneo/wiki/Ethical-Consideration).
+
+
 ## Design Brainstorm and Prototyping
 
-Equipped with research insights we started to translate these findings into design concepts. Building a concept to test if the app added up according to the use case and user needs/ preferences, we made prototypes in Figma. We are trying to make the Figma and the actual prototype almost parallelly so that all of us can monitor the progress. Since this course doesn't require us to make a fully built product, we did what we think a fully working prototype.
+As we had researched, we took the first step to turn user insights into low fidelty wireframes and mood boards, and finally transforming them into high fidelty prototypes. We simplified user flow so users could easily find or create activities. At the same time, we were prototyping the real time home screen feed and the “Create Activity” screen simultaneously with the Figma design. Our stand ups helped us refine our app with into an iterative process.
 
 ### Per 23/9/2024
 * **Real-time home screen feed with nearby activities**
@@ -81,7 +62,7 @@ Equipped with research insights we started to translate these findings into desi
 
   Prototyping: 70% (minus backend)
 
-* **Rewards**
+* **Rewards (after users joined an activity or host an activity)**
 
   Figma Design: 50%
 
@@ -97,7 +78,7 @@ Equipped with research insights we started to translate these findings into desi
 
 * Real-time home screen feed with nearby activities (based on location and interest): 100%
 * Explore and Create Activity Screen: Search activity and flow for making and hosting their own activities easily for the user: 100%
-* Rewards: 100%
+* Rewards: 100% (We simulated the name of the companies since this is a prototype)
 * Profile and Settings: 100%
 
 ## After First Standup (9/9/2024)
@@ -108,4 +89,5 @@ Prior to the first standup, we already concluded the research phase of our proje
 
 We did some refining and more features for this standup. The outcome from the teaching team was very positive and we are very on track. Although some refinements required. This standup was again quite a success. The only critique we got was "Is it social or mobile enough?". After this standup, we continued working on the app, making sure that this app can lead to "as social and mobile as possible".
 
-## After Tradeshow (TBC)
+## After Tradeshow 
+We finalised all of the features before the tradeshow. We also prepared some post-its to ask the guests to give their spontaneous reaction, feedback, or comments about our prototype. The feedback from the tradeshow we got were almost all positive. The ONLY critique we got was, the idea of the prototype was great, but how if a user potentially doing some misconduct or disgraceful action during the meetups. We accepted that critique, but again, we consider it "beyond our scope".
