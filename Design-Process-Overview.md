@@ -32,11 +32,17 @@ Our questionnaire tells us that most of the respondents are sometimes involved i
 ## Ethical Consideration
 This has been detailed [here](https://github.com/abdulwibisono/Spontaneo/wiki/Ethical-Consideration).
 
+![IMG_4359](https://github.com/user-attachments/assets/59c63024-6b06-46b1-b01c-b1aca87de931)
+
+
 We are taking privacy and safety concerns seriously in our project. Using the “Ethics for Designers” framework, the problem of ethical considerations including data privacy and user safety are evaluated with care. 
 
 
 ## Design and Prototyping
 Artefacts can be found [here](https://github.com/abdulwibisono/Spontaneo/wiki/Design-Artefacts).
+
+
+![IMG_4385](https://github.com/user-attachments/assets/b6f94ea8-c18d-487f-9e69-e038ed2357a4)
 
 
 As we had researched, we took the first step to turn user insights into low fidelty wireframes and mood boards, and finally transforming them into high fidelty prototypes. We simplified user flow so users could easily find or create activities. At the same time, we were prototyping the real time home screen feed and the “Create Activity” screen simultaneously with the Figma design. Our stand ups helped us refine our app with into an iterative process.
